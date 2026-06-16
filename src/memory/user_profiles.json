@@ -1,0 +1,48 @@
+{
+  "default_user": {
+    "name": "Alex Morgan",
+    "company": "Acme Corp",
+    "role": "Product Manager",
+    "email": "alex.morgan@acme.com",
+    "style_preferences": {
+      "default_tone": "formal",
+      "sign_off": "Best regards",
+      "signature_block": "Alex Morgan\nProduct Manager | Acme Corp\nalex.morgan@acme.com"
+    },
+    "past_drafts": [
+      {
+        "timestamp": "2026-06-16T17:13:20.957766+00:00",
+        "intent": "follow_up",
+        "tone": "formal",
+        "subject": "Follow-up on our conversation",
+        "body": "{\"intent\": \"outreach\", \"confidence\": 0.85, \"sub_intent\": \"introduction\"}",
+        "model_used": "openai"
+      },
+      {
+        "timestamp": "2026-06-16T17:13:45.247588+00:00",
+        "intent": "follow_up",
+        "tone": "formal",
+        "subject": "Follow-up on our conversation",
+        "body": "Dear Colleague,\n\nThank you for taking the time to connect. I wanted to follow up on our recent discussion and share a few thoughts on next steps.\n\nPlease let me know if you have any questions or would like to schedule a call.\n\nBest regards,\nAlex Morgan",
+        "model_used": "openai"
+      },
+      {
+        "timestamp": "2026-06-16T17:22:57.408695+00:00",
+        "intent": "follow_up",
+        "tone": "casual",
+        "subject": "Quick Follow-Up!",
+        "body": "Hey Sara,\n\nI hope you\u2019re doing well! I just wanted to check in and see how things are going with the project we discussed last week. Have you made any progress on your end? I\u2019m really excited to hear your thoughts and any updates you might have.\n\nLet me know if you need anything from me to keep things moving along!\n\nBest,\nAlex Morgan\nProduct Manager\nAcme Corp",
+        "model_used": "gpt-4o-mini"
+      },
+      {
+        "timestamp": "2026-06-16T17:27:33.120428+00:00",
+        "intent": "follow_up",
+        "tone": "formal",
+        "subject": "Follow-up on Our Recent Discussion",
+        "body": "Dear Ms. [Last Name],\n\nI hope this message finds you well. I am writing to follow up on our recent conversation regarding the upcoming project deadlines and resource allocation. I wanted to confirm whether you have had the opportunity to review the proposed timeline and if there are any additional insights you would like to share.\n\nFurthermore, I would appreciate your input on the action items we discussed, particularly concerning the collaboration with the marketing team. Your expertise will be invaluable as we move forward.\n\nThank you for your attention to these matters. I look forward to your response.\n\nBest regards,\n\nAlex Morgan\nProduct Manager\nAcme Corp",
+        "model_used": "gpt-4o-mini"
+      }
+    ],
+    "edit_history": []
+  }
+}
